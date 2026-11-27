@@ -134,7 +134,7 @@ sequenceDiagram
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/vikrant-project/whisper-private-messenger.git
+git clone https://github.com/dreamagent-xyz/whisper-private-messenger.git
 cd whisper-private-messenger
 
 # Install backend dependencies
